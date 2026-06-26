@@ -1,0 +1,207 @@
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #fcf8f5;
+    color: #3e2723;
+}
+
+
+header {
+    background-color: #3e2723;
+    color: white;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 1.5rem;
+}
+
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), 
+                url('img/cafe-shop.jpg') center/cover no-repeat;
+    height: 60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+
+.especialidades {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.especialidades h2 {
+    margin-bottom: 2rem;
+}
+
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 30px; 
+    flex-wrap: wrap; 
+}
+
+
+.tarjeta {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 300px;
+    text-align: center;
+}
+
+
+.tarjeta img {
+    width: 100%;
+    height: 200px; 
+    object-fit: contain; 
+    background-color: #fcf8f5;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+
+.logo img {
+    height: 50px;      
+    width: auto;        
+    object-fit: contain; 
+}
+
+
+.ubicacion-horario {
+    padding: 5rem 2rem;
+    background-color: #ffffff; 
+}
+
+.contenedor-ubicacion {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap; 
+}
+
+.info-contacto {
+    flex: 1;
+    min-width: 300px;
+}
+
+.info-contacto h2 {
+    color: #3e2723;
+    font-size: 2.2rem;
+    margin-bottom: 0.5rem;
+}
+
+.info-contacto .subtitulo {
+    color: #6d4c41;
+    margin-bottom: 2rem;
+}
+
+.detalle {
+    margin-bottom: 1.5rem;
+}
+
+.detalle h3 {
+    color: #3e2723;
+    font-size: 1.2rem;
+    margin-bottom: 0.3rem;
+}
+
+.detalle p {
+    color: #555555;
+    line-height: 1.5;
+}
+
+
+.mapa-simulado {
+    flex: 1;
+    min-width: 300px;
+    height: 300px;
+    background-color: #e0e0e0; 
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #bcaaa4;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.mapa-simulado:hover {
+    background-color: #eeeeee;
+}
+
+.marcador-mapa {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+    animation: bounce 2s infinite;
+}
+
+.mapa-simulado p {
+    color: #6d4c41;
+    font-weight: bold;
+}
+
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+footer {
+    background-color: #3e2723; 
+    color: #bcaaa4; 
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.contenido-footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.redes-sociales a {
+    color: #f5f5f5;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.redes-sociales a:hover {
+    color: #d7ccc8; 
+}
+
+
+@media (max-width: 600px) {
+    .contenido-footer {
+        flex-direction: column;
+        text-align: center;
+    }
+}
